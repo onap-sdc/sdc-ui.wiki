@@ -51,7 +51,7 @@ export default {
 ```
 
 ## 5. Add your component to storybook
-See [Adding a component to storybook]().
+See [Adding a component to storybook](https://github.com/onap-sdc/sdc-ui/wiki/Adding-a-new-component-to-storybook).
 
 ## 6. Push and create a new pull request
 Push your branch to origin/feature/myComponent, and create a new pull request.
