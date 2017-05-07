@@ -2,7 +2,7 @@
 To add a new component to this project, and to its showcase powered by [storybook](https://github.com/storybooks/storybook), follow the following simple guidelines. Throughout this guide, we will pretend to be adding a new component called *myComponent*.
 
 ## 1. Create a new feature branch
-Create a new branch named feature/myComponent.
+In your forked repository, after making sure your `master` branch is synced with original repository's `master`, create a new branch named feature/myComponent.
 
 ## 2. Add .html and .scss files
 * Under the components directory at the root of the project, create a new directory with the name of your component.
@@ -54,11 +54,9 @@ export default {
 See [Adding a component to storybook](https://github.com/onap-sdc/sdc-ui/wiki/Adding-a-new-component-to-storybook).
 
 ## 6. Push and create a new pull request
-Push your branch to origin/feature/myComponent, and create a new pull request.
+Push your branch to your fork's origin/feature/myComponent, and create a new pull request from your fork to the original repo.
 
 ## 7. Release if needed
-After your pull request has been approved, your code is in the master branch. If you know your component should be a new release to npm, make sure to run
-```npm version [ <newversion> | major | minor | patch ]``` with the appropriate version change. This command alters package.json accordingly, and creates a git tag. Next, push your branch with ```git push --tags``` to push the release tag to Github, and then create another pull request to merge the tag into master.
+If your changes require a new release to `npm`, please contact the administrators.
 
-Hurray! your component can now be consumed from npm, and is live at the [showcase](https://onap-sdc.github.io/sdc-ui/).
-
+Hurray! your component is live at the [showcase](https://onap-sdc.github.io/sdc-ui/), and if it was released can be consumed from npm.
