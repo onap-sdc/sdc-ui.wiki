@@ -6,7 +6,7 @@ After you've forked this repository, go to [travis](https://travis-ci.org), and 
 
 ## 2. Define environment variables
 Go to your repository setting in travis. There are two environment variables you need to define:
-* GITHUB_TOKEN: your personal access token. If you don't know how to create one, follow this [guide](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/). Make sure the 'Display value in build log' switch is off, so that your token will be encrypted.
+* GITHUB_TOKEN: your personal access token. If you don't know how to create one, follow this [guide](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/). When you create your token, use 'repo' permissions only. Make sure the 'Display value in build log' switch is off, so that your token will be encrypted.
 * DEPLOY: set this variable to 1 if you want builds to trigger deployment, 0 otherwise. This time, make sure the 'Display value in build log' switch is on. NOTE: setting this to 1 will trigger a deployment on **every** branch you push to your repo, not only on master (because no work should be done on your fork's master anyways.)
 
 ## 3. Check that travis is working
