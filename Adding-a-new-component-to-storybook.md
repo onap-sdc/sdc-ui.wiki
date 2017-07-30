@@ -54,7 +54,7 @@ After we built the configuration object, we need to define the story and export 
 // stories/MyComponents.stories.js
 
 const MyComponents = () => (
-    <Examples examples={examples}
+    <Examples examples={examples} />
 )
 
 export default MyComponents;
